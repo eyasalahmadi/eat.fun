@@ -1,0 +1,40 @@
+name: test
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^8.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+  - family: Rosario
+    fonts:
+
+  assets:
+    - images/Splash_Screen.svg
+    - images/google.png
+    - images/facebook.png
+    - images/burger.png
+    - images/pizza.png
+    - images/Ellipse.png
+    - images/Burger_icon.png
+    - images/platter_icon.png
+    - images/pizza_icon.png
+    - images/cheeseBurger.png
+    - images/stars.png
